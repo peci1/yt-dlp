@@ -4,6 +4,26 @@
 # To create a release, dispatch the https://github.com/yt-dlp/yt-dlp/actions/workflows/release.yml workflow on master
 -->
 
+### 2025.08.22.1
+
+#### Core changes
+- [Fixed audio selection](https://github.com/yt-dlp/yt-dlp/commit/f5ebc23ee9dd92ec070db67776fadc868191ccd1) by [pukkandan](https://github.com/pukkandan)
+- [Update nova.py](https://github.com/yt-dlp/yt-dlp/commit/11707e25aa6e9098b84bc6e9bfc6a1cec16c09d8) by [pukkandan](https://github.com/pukkandan)
+- [ceskatelevize/ivysilani: temporary workaround for broken extractor (2025-01 by jirih + srt -> vtt patch)](https://github.com/yt-dlp/yt-dlp/commit/4e2745d35d1ea66f7d92451ac1e51befef240f6e) by [pukkandan](https://github.com/pukkandan)
+- [on basic DNS resolution errors, wait a bit before the next attempt to avoid busy looping.](https://github.com/yt-dlp/yt-dlp/commit/6891c3c0abd4eb766de27ed1d684dfb559f8aa4c) by [pukkandan](https://github.com/pukkandan)
+- [temporary hack: when downloading videos, select one audio track for each available language](https://github.com/yt-dlp/yt-dlp/commit/6cf95097727e25f97ec29622d9f902a3fa49a2de) by [pukkandan](https://github.com/pukkandan)
+- iprima: [use localTitle as a default for title as it contains more information (TV show name and episode number)](https://github.com/yt-dlp/yt-dlp/commit/6107a6b1a0d232e99a6d8d6d351d495333cb6528) by [pukkandan](https://github.com/pukkandan)
+- nova: [replace title with a more descriptive one if possible](https://github.com/yt-dlp/yt-dlp/commit/256425800efe30e7bcb611a7f1fa9193a669f8d4) by [pukkandan](https://github.com/pukkandan)
+
+#### Extractor changes
+- **youtube**: [Add `es5` and `es6` player JS variants](https://github.com/yt-dlp/yt-dlp/commit/f2919bd28eac905f1267c62b83738a02bb5b4e04) ([#14005](https://github.com/yt-dlp/yt-dlp/issues/14005)) by [bashonly](https://github.com/bashonly)
+
+#### Postprocessor changes
+- **xattrmetadata**: [Only set "Where From" attribute on macOS](https://github.com/yt-dlp/yt-dlp/commit/bdeb3eb3f29eebbe8237fbc5186e51e7293eea4a) ([#13999](https://github.com/yt-dlp/yt-dlp/issues/13999)) by [bashonly](https://github.com/bashonly)
+
+#### Misc. changes
+- **build**: [Bump PyInstaller version to 6.15.0 for Windows](https://github.com/yt-dlp/yt-dlp/commit/681ed2153de754c2c885fdad09ab71fffa8114f9) ([#14002](https://github.com/yt-dlp/yt-dlp/issues/14002)) by [bashonly](https://github.com/bashonly)
+
 ### 2025.08.11
 
 #### Important changes
