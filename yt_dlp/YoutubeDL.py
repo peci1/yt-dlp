@@ -2516,12 +2516,16 @@ class YoutubeDL:
                             yield _merge(pair)
                         return
 
-                    res = next(selector_1(ctx))
+                    res = next(selector_1(ctx), None)
+                    if res is None:
+                        return
                     from copy import deepcopy
                     ctx_copy = deepcopy(ctx)
                     for lang in audio_lang_to_format:
                         ctx_copy["formats"] = audio_lang_to_format[lang]
-                        res = _merge((res, next(selector_2(ctx_copy))))
+                        tmp = next(selector_2(ctx_copy), None)
+                        if tmp is not None:
+                            res = _merge((res, tmp))
                     yield res
 
             elif selector.type == SINGLE:  # atom
